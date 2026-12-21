@@ -1,0 +1,46 @@
+/* Aussie Tradie Reels Hub — Unique Theme */
+:root {
+  --bg: #0a101d;
+  --surface: #121b2e;
+  --border: #223252;
+  --accent: #3b82f6;
+  --accent2: #60a5fa;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+a { color:var(--accent2); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.container { max-width:1080px; margin:0 auto; padding:0 20px; }
+header { background:rgba(8,12,18,0.94); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+.hdr { display:flex; align-items:center; justify-content:space-between; min-height:64px; gap:14px; flex-wrap:wrap; }
+.brand { font-weight:800; color:#fff; display:inline-flex; align-items:center; gap:8px; font-size:1.02rem; }
+.pill { background:var(--accent); color:#071013; padding:2px 8px; border-radius:6px; font-size:0.72rem; font-weight:800; }
+nav { display:flex; gap:8px; flex-wrap:wrap; }
+nav a { color:#cbd5e1; font-size:0.85rem; padding:6px 10px; border-radius:6px; }
+nav a:hover { background:var(--surface); color:#fff; text-decoration:none; }
+.hero { padding:46px 0 36px; border-bottom:1px solid var(--border); background:radial-gradient(circle at 80% 15%, rgba(255,255,255,0.06), transparent 45%), var(--surface); }
+.eyebrow { display:inline-block; font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent2); border:1px solid var(--border); padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+h1 { margin:0 0 12px; font-size:clamp(1.7rem,3.3vw,2.4rem); line-height:1.2; max-width:860px; }
+.lead { color:#cbd5e1; max-width:760px; margin:0 0 22px; font-size:1.03rem; }
+.btn { display:inline-flex; align-items:center; gap:6px; background:var(--accent); color:#071013; font-weight:700; padding:11px 19px; border-radius:8px; font-size:0.93rem; }
+.btn:hover { background:var(--accent2); color:#071013; text-decoration:none; }
+main { padding:32px 0 50px; }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:22px; margin-bottom:22px; }
+.card h2 { margin-top:0; font-size:1.28rem; color:#fff; }
+.card h3 { font-size:1.02rem; color:var(--accent2); margin-bottom:6px; }
+.card p, .card li { color:#cbd5e1; font-size:0.95rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+.mini { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px; display:flex; flex-direction:column; gap:8px; }
+.mini:hover { border-color:var(--accent); text-decoration:none; }
+.mini h3 { margin:0; font-size:1rem; color:#fff; }
+.mini p { margin:0; font-size:0.88rem; color:var(--muted); }
+.calc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:14px 0; }
+.calc-grid label { display:flex; flex-direction:column; gap:5px; font-size:0.84rem; color:#cbd5e1; font-weight:600; }
+.calc-grid input { padding:9px 11px; border-radius:6px; border:1px solid var(--border); background:var(--bg); color:#fff; font-size:0.95rem; }
+.calc-result { background:var(--bg); border-left:4px solid var(--accent); padding:13px 16px; border-radius:6px; font-weight:700; color:var(--accent2); }
+.net-bar { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.net-bar a { font-size:0.82rem; background:var(--bg); border:1px solid var(--border); padding:6px 11px; border-radius:999px; color:#cbd5e1; }
+.net-bar a:hover { border-color:var(--accent); color:var(--accent2); text-decoration:none; }
+footer { border-top:1px solid var(--border); padding:28px 0; color:var(--muted); font-size:0.84rem; }
